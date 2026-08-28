@@ -1,0 +1,291 @@
+/* =========================
+   ページ全体
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Yu Gothic",
+    "Hiragino Kaku Gothic ProN",
+    sans-serif;
+  background-color: #f7f4ee;
+  color: #333333;
+  line-height: 1.8;
+}
+
+header {
+  padding: 45px 20px;
+  background-color: #6f8f72;
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 38px;
+}
+
+header p {
+  margin: 10px 0 0;
+  font-size: 18px;
+}
+
+nav {
+  padding: 15px;
+  background-color: white;
+  text-align: center;
+  border-bottom: 1px solid #dddddd;
+}
+
+nav a {
+  display: inline-block;
+  margin: 5px 15px;
+  color: #456548;
+  font-size: 17px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  width: 90%;
+  max-width: 950px;
+  margin: 40px auto;
+}
+
+section {
+  margin-bottom: 35px;
+  padding: 30px;
+  border-radius: 16px;
+}
+
+section h2 {
+  margin-top: 0;
+  font-size: 28px;
+}
+
+
+/* =========================
+   1. プロフィール
+========================= */
+.profile-section {
+  background-color: #fff5e8;
+  border-left: 10px solid #d69257;
+}
+
+.profile-section h2 {
+  color: #a85e25;
+}
+
+.profile-content {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.profile-photo {
+  width: 210px;
+  height: 210px;
+  object-fit: cover;
+  border: 6px solid white;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.profile-details {
+  flex: 1;
+  font-size: 18px;
+}
+
+.profile-details p {
+  margin: 10px 0;
+}
+
+.profile-label {
+  display: inline-block;
+  width: 100px;
+  color: #7b471f;
+  font-weight: bold;
+}
+
+
+/* =========================
+   2. 経歴
+========================= */
+.history-section {
+  background-color: #edf5ff;
+  border: 3px solid #8aaed4;
+}
+
+.history-section h2 {
+  color: #3c6c9d;
+}
+
+.history-block {
+  margin-bottom: 25px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.history-block:last-child {
+  margin-bottom: 0;
+}
+
+.history-block h3 {
+  margin-top: 0;
+  color: #3c6c9d;
+  font-size: 22px;
+}
+
+.history-item {
+  display: flex;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.history-item:last-child {
+  border-bottom: none;
+}
+
+.history-year {
+  min-width: 140px;
+  color: #555555;
+  font-weight: bold;
+}
+
+
+/* =========================
+   3. スキル
+========================= */
+.skill-section {
+  background-color: #f1ebfa;
+  border-top: 8px solid #8665a8;
+}
+
+.skill-section h2 {
+  color: #644487;
+}
+
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  padding: 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.skill-card h3 {
+  margin-top: 0;
+  color: #644487;
+}
+
+.skill-level {
+  color: #8665a8;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+/* =========================
+   4. 趣味
+========================= */
+.hobby-section {
+  background-color: #eef8ec;
+  border: 3px dashed #72a56e;
+}
+
+.hobby-section h2 {
+  color: #4f804b;
+}
+
+.hobby-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.hobby-card {
+  padding: 25px 15px;
+  background-color: white;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.hobby-card h3 {
+  color: #4f804b;
+}
+
+.hobby-icon {
+  font-size: 45px;
+}
+
+
+/* =========================
+   フッター
+========================= */
+footer {
+  padding: 25px;
+  background-color: #4c5b4d;
+  color: white;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+
+/* =========================
+   スマートフォン対応
+========================= */
+@media screen and (max-width: 700px) {
+  header h1 {
+    font-size: 29px;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px;
+  }
+
+  section {
+    padding: 22px;
+  }
+
+  .profile-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-label {
+    display: block;
+    width: auto;
+  }
+
+  .history-item {
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .skill-list,
+  .hobby-list {
+    grid-template-columns: 1fr;
+  }
+}
