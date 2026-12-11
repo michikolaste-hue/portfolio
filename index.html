@@ -1,180 +1,139 @@
+
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
   <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>酒井美智子のポートフォリオ</title>
-
-  <!-- 外部CSSを読み込む -->
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
+  <!-- ヘッダー -->
   <header>
-    <h1>酒井美智子のポートフォリオ</h1>
-    <p>これまでの経験と、好きなことをご紹介します</p>
+    <div class="container header-inner">
+      <h1>My Portfolio</h1>
+      <nav>
+        <a href="#profile">プロフィール</a>
+        <a href="#career">経歴</a>
+        <a href="#skills">スキル</a>
+        <a href="#hobby">趣味</a>
+      </nav>
+    </div>
   </header>
 
-  <nav>
-    <a href="#profile">プロフィール</a>
-    <a href="#history">経歴</a>
-    <a href="#skills">スキル</a>
-    <a href="#hobby">趣味</a>
-  </nav>
+  <!-- メインビジュアル -->
+  <section class="hero">
+    <p>WELCOME TO MY PORTFOLIO</p>
+    <h2>酒井 美智子</h2>
+    <p>これまでの経験と、好きなことをご紹介します。</p>
+    <a href="#profile" class="hero-button">詳しく見る</a>
+  </section>
 
-  <main>
+  <main class="container">
 
-    <!-- 1. プロフィール -->
-    <section id="profile" class="profile-section">
-      <h2>プロフィール</h2>
-
-      <div class="profile-content">
-
-        <!-- profile.jpgを本人の写真に差し替えてください -->
-        <img
-          src="profile.jpg"
-          alt="山田花子のプロフィール写真"
-          class="profile-photo"
-        >
-
-        <div class="profile-details">
-          <p>
-            <span class="profile-label">名前</span>
-            酒井美智子
-          </p>
-
-          
-           
-           
-          
-
-          <p>
-            <span class="profile-label">メール</span>
-           michiko.laste@gmail.com
-          </p>
-
-          <p>
-            <span class="profile-label">概要</span>
-            人と話すことが好きで、これまでの経験を生かしながら、
-            新しいことにも少しずつ挑戦しています。
-          </p>
+    <!-- プロフィール -->
+    <section id="profile" class="section">
+      <h2 class="section-title">Profile</h2>
+      <div class="profile-card">
+        <div class="profile-image">
+          <img src="images/profile.jpg" alt="プロフィール写真">
         </div>
-
-      </div>
-    </section>
-
-    <!-- 2. 経歴 -->
-    <section id="history" class="history-section">
-      <h2>経歴</h2>
-
-     
-       
-
-      <div class="history-block">
-        <h3>職歴</h3>
-
-        <div class="history-item">
-          <div class="history-year">1973年4月</div>
-          <div>株式会社ひまわり 入社</div>
-        </div>
-
-        <div class="history-item">
-          <div class="history-year">1990年4月</div>
-          <div>さくら商店 勤務</div>
-        </div>
-
-        <div class="history-item">
-          <div class="history-year">2020年3月</div>
-          <div>さくら商店 退職</div>
+        <div class="profile-text">
+          <h3>酒井 美智子</h3>
+          <p class="email">メール：michiko.laste@gmail.com</p>
+          <p>
+            人と話すことが好きで、これまでの経験を
+            生かしながら、新しいことにも少しずつ
+            挑戦しています。
+          </p>
         </div>
       </div>
     </section>
 
-    <!-- 3. スキル -->
-    <section id="skills" class="skill-section">
-      <h2>スキル</h2>
+    <!-- 経歴 -->
+    <section id="career" class="section">
+      <h2 class="section-title">Career</h2>
+      <div class="career-card">
+        <div class="career-item">
+          <span>1973年4月</span>
+          <p>株式会社ひまわり 入社</p>
+        </div>
+        <div class="career-item">
+          <span>1990年4月</span>
+          <p>さくら商店 勤務</p>
+        </div>
+        <div class="career-item">
+          <span>2020年3月</span>
+          <p>さくら商店 退職</p>
+        </div>
+      </div>
+    </section>
 
-      <div class="skill-list">
+    <!-- スキル -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+      <div class="skill-grid">
 
         <div class="skill-card">
+          <div class="skill-icon">💻</div>
           <h3>HTML・CSS</h3>
-          <p class="skill-level">Progate レベル 17</p>
-
-          <p>
-            Webページの基本的な構造や、文字・色・配置の変更を学習しています。
-          </p>
+          <span>Progate レベル17</span>
+          <p>Webページの基本的な構造や、
+          文字・色・配置の変更を学習しています。</p>
         </div>
 
         <div class="skill-card">
+          <div class="skill-icon">🌐</div>
           <h3>JavaScript</h3>
-          <p class="skill-level">Progate レベル 2</p>
-
-          <p>
-            変数、条件分岐、コンソールへの出力などを学習しています。
-          </p>
+          <span>Progate レベル2</span>
+          <p>変数、条件分岐、コンソールへの
+          出力などを学習しています。</p>
         </div>
 
         <div class="skill-card">
+          <div class="skill-icon">⌨️</div>
           <h3>タイピング</h3>
-          <p class="skill-level">基本操作</p>
-
-          <p>
-          日本語入力は出来るようになりました。<br>
-          ブラインドタッチを練習してます。
-          </p>
+          <span>基本操作</span>
+          <p>日本語入力は出来るようになりました。
+          ブラインドタッチを練習しています。</p>
         </div>
 
         <div class="skill-card">
+          <div class="skill-icon">🤝</div>
           <h3>コミュニケーション</h3>
-          <p class="skill-level">経験あり</p>
-
-          <p>
-          小学校の子供たちの家庭科の指導のお手伝いにも参加してます。
-          昔実家の店のお手伝いをしていました。
-          </p>
+          <span>経験あり</span>
+          <p>小学校の子供たちの家庭科の指導の
+          お手伝いにも参加しています。
+          昔、実家の店のお手伝いをしていました。</p>
         </div>
 
       </div>
     </section>
 
-    <!-- 4. 趣味 -->
-    <section id="hobby" class="hobby-section">
-      <h2>趣味</h2>
-
-      <div class="hobby-list">
+    <!-- 趣味 -->
+    <section id="hobby" class="section">
+      <h2 class="section-title">Hobby</h2>
+      <div class="hobby-grid">
 
         <div class="hobby-card">
-          <div class="hobby-icon">🌷</div>
+          <div class="hobby-image">🌷</div>
           <h3>園芸</h3>
-
-          <p>
-            季節のバラや観葉植物を育てることを楽しんでいます。
-          </p>
+          <p>季節のバラや観葉植物を育てることを
+          楽しんでいます。</p>
         </div>
 
         <div class="hobby-card">
-          <div class="hobby-icon">🍳</div>
+          <div class="hobby-image">🍳</div>
           <h3>料理</h3>
-
-          <p>
-            家族のために家の畑で作った野菜で料理をしています。
-          </p>
+          <p>家族のために家の畑で作った野菜で
+          料理をしています。</p>
         </div>
 
         <div class="hobby-card">
-          <div class="hobby-icon">🚶</div>
+          <div class="hobby-image">🚶</div>
           <h3>フィットネス</h3>
-
-          <p>
-          健康の為に  もう19年も通っています。
-          </p>
+          <p>健康の為にもう19年も通っています。</p>
         </div>
 
       </div>
@@ -182,10 +141,11 @@
 
   </main>
 
+  <!-- フッター -->
   <footer>
-    <p>&copy; 2026 酒井美智子</p>
+    <p>© 2026 酒井美智子</p>
+    <a href="#">ページのトップへ ↑</a>
   </footer>
 
 </body>
-
 </html>
